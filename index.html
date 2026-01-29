@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dhruvi Khandelwal</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navbar -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">DK</a>
+                <div class="nav-links">
+                    <a href="#home" class="active">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#blog">Projects</a>
+                    <a href="#contact">Contact</a>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_.dhruvi.x" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/Dhruvi0420" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/dhruvi-khandelwal-18669a32a" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="nav-actions" aria-label="Navbar actions">
+                    <form class="nav-search" role="search">
+                        <input id="nav-search-input" type="search" placeholder="Search" aria-label="Search" />
+                        <button id="nav-search-btn" type="submit" aria-label="Search">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </form>
+                    <button id="appearance-toggle" class="appearance-toggle" type="button" aria-label="Appearance">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                </div>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="welcome-text">Hello!</span>
+                <h1>I'm <span class="highlight">Dhruvi Khandelwal</span></h1>
+                <p class="subtitle">A passionate developer and designer.</p>
+                <div class="hero-buttons">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#about" class="btn btn-outline">Learn More</a>
+                </div>
+            </div>
+            <img src="48.jpeg" alt="Decorative element" class="element">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="45.jpeg" alt="About Me" class="about-img">
+                </div>
+                <div class="about-text">
+                    <h2 class="section-title">About Me</h2>
+                    <p>
+                        My name is Dhruvi.
+                        I’m a BCA student with a growing interest in web development and software technologies. I enjoy learning how code works behind the scenes and how it can be used to create practical and meaningful digital solutions.
+                        I like working on websites and small projects that focus on simplicity, functionality and good user experience. I’m always eager to learn new tools, improve my skills and grow as a developer step by step.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section id="blog" class="section blog-section">
+        <div class="container">
+            <h2 class="section-title">My Projects</h2>
+            <div class="blog-grid">
+                <!-- Blog Post 1 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="Bakery.png" alt="Blog Post 1">
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="https://therusticwhisk.vercel.app/">The Rustic Whisk</a></h3>
+                        <p>this is a responsive bakery website project featuring a clean layout, modern design and smooth user experience, built as part of my college coursework to strengthen my web development skills.</p>
+                        <a href="https://therusticwhisk.vercel.app/" class="read-more" target="_blank"> View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 2 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="hackathon.png" alt="Blog Post 2">
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="https://github.com/Dhruvi0420/Hackathon-2025.git">Eco Sphere</a></h3>
+                        <p> This is a web project developed during a hackathon with the aim of raising awareness about sustainability. The project focuses on simple navigation, eco-centric content, and a visually engaging user experience.</p>
+                        <a href="https://github.com/Dhruvi0420/Hackathon-2025.git" class="read-more" target="_blank">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+
+                <!-- Blog Post 3 -->
+                <article class="blog-card">
+                    <div class="blog-image">
+                        <img src="saree.png" alt="Blog Post 3">
+                    </div>
+                    <div class="blog-content">
+                        <h3><a href="https://github.com/Dhruvi0420/Saree-Website">paNhari</a></h3>
+                        <p>This is an identity design project centered around the richness and diversity of Indian sarees. The project emphasizes traditional aesthetics, color harmony and visual storytelling to create a strong and elegant brand presence.</p>
+                        <a href="https://github.com/Dhruvi0420/Saree-Website" class="read-more" target="_blank">View Project <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="text-center">
+                <a href="https://github.com/Dhruvi0420?tab=repositories" class="btn btn-outline" target="_blank">View All Projects</a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Email Me</h3>
+                            <a href="mailto:dhruvikhandelwal97@gmail.com">dhruvikhandelwal97@gmail.com</a>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3>Call Me</h3>
+                            <a href="tel:+917878286774">+91 7878286774</a>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <input type="text" placeholder="Subject" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <h3>Dhruvi</h3>
+                    <p>Designer and Developer</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/_.dhruvi.x" aria-label="Twitter" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://github.com/Dhruvi0420" aria-label="GitHub" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/dhruvi-khandelwal-18669a32a" aria-label="LinkedIn" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#blog">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <!-- <div class="footer-newsletter">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to get the latest updates and news.</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Your Email" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div> -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Dhruvi. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Update year in footer
+        document.addEventListener('DOMContentLoaded', function() {
+            const yearElement = document.querySelector('.footer-bottom p');
+            if (yearElement) {
+                const currentYear = new Date().getFullYear();
+                yearElement.textContent = `© ${currentYear} Dhruvi. All rights reserved.`;
+            }
+        });
+    </script>
+</body>
+</html>
